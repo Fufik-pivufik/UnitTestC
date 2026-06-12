@@ -1,0 +1,2 @@
+CompileFlags:
+	Add: [-I/home/mona/programming/C/projects/libraries/UnitTestC/include, -I/home/mona/programming/C/projects/libraries/UnitTestC/extend, -xc, -std=c23]

@@ -1,0 +1,11 @@
+{
+  "name": "UnitTestC",
+  "version": "",
+  "main-file": "main.c",
+  "compiler": "gcc",
+  "c++ standart": "c23",
+  "path": "/home/mona/programming/C/projects/libraries/UnitTestC",
+  "flags": [],
+  "extends": null,
+  "test-path": ""
+}
